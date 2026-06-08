@@ -1,4 +1,4 @@
-# Kame House Portfolio
+# My 3D Art Studio Portfolio
 
 ![alt text](exemple.png)
 
